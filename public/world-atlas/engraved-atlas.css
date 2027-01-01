@@ -1,0 +1,71 @@
+/* Outer world and quest plates: original expedition print, not a game UI replica.
+   Photo, profile, and travel forms retain the existing clean archive styling. */
+body:has(#board:not(.hidden)),body:has(.quest-grid),body:has(.chapter-rail),body:has(.model-display){--ink:#49443b;--muted:#776c5e;--accent:#a45c44;--paper:#f0e5cc;--line:#b6a48b;--deep:#725d4b;background:#e8dfcb;color:var(--ink)}
+body:is(:has(#board:not(.hidden)),:has(.quest-grid),:has(.chapter-rail),:has(.model-display)) .shell{background:transparent;max-width:none;padding:0 18px 16px}
+body:is(:has(#board:not(.hidden)),:has(.quest-grid),:has(.chapter-rail),:has(.model-display)) .mast{height:74px;min-height:74px;padding:0 12px;border-bottom:1px solid #6f625349;gap:22px}
+body:is(:has(#board:not(.hidden)),:has(.quest-grid),:has(.chapter-rail),:has(.model-display)) .mast .wordmark{font-family:Georgia,"Songti SC","Noto Serif CJK SC",serif;font-size:23px;font-weight:600;letter-spacing:.07em;color:#493f35}
+body:is(:has(#board:not(.hidden)),:has(.quest-grid),:has(.chapter-rail),:has(.model-display)) .mast .stat{color:#766b5b;font-size:12px;letter-spacing:.04em}
+body:is(:has(#board:not(.hidden)),:has(.quest-grid),:has(.chapter-rail),:has(.model-display)) .mast .stat b{font:500 22px Georgia,serif;color:#735746}
+body:is(:has(#board:not(.hidden)),:has(.quest-grid),:has(.chapter-rail),:has(.model-display)) .mast .od-nav{background:none;border-radius:0;padding:0;gap:8px;align-self:stretch;align-items:center}
+body:is(:has(#board:not(.hidden)),:has(.quest-grid),:has(.chapter-rail),:has(.model-display)) .mast .od-nav button{background:none;color:#746b5c;border-radius:0;border-bottom:1px solid transparent;box-shadow:none;padding:6px 12px;font:500 14px Georgia,"Songti SC","Noto Serif CJK SC",serif;letter-spacing:.09em}
+body:is(:has(#board:not(.hidden)),:has(.quest-grid),:has(.chapter-rail),:has(.model-display)) .mast .od-nav button.active{background:none;color:#934d3b;border-bottom:2px solid #934d3b;font-weight:700;box-shadow:none}
+body:is(:has(#board:not(.hidden)),:has(.quest-grid),:has(.chapter-rail),:has(.model-display)) .mast .nav-symbol{filter:grayscale(1);opacity:.85}
+.shell .board{border:1px solid #7e7463;border-radius:0;background:#b9ccca;box-shadow:0 0 0 3px #f4ecd8;min-height:0;margin-top:8px}
+.board .map-panel{height:calc(100dvh - 106px);min-height:520px;overflow:hidden}
+.paper-atlas .paper-inner{background:#b9ccca;isolation:isolate}
+body .paper-mode .paper-inner:after{display:block!important;content:""!important;position:absolute;inset:9px;z-index:2;pointer-events:none;border:1px solid #655e4c85;box-shadow:inset 0 0 0 3px #e6debf65;background:none;clip-path:none}
+body .paper-mode .paper-inner .paper-compass{display:block!important;top:76px;left:25px;width:108px;height:108px;background:url('atlas-ornament.svg') center/contain no-repeat;z-index:3;pointer-events:none;font-size:0;color:transparent;opacity:.82}
+.paper-inner .paper-compass small{display:none}
+.paper-caption{color:#526a64;bottom:15px;right:21px;font:11px Georgia,serif;letter-spacing:.08em;background:#dfe3d2c7;padding:3px 6px;border:1px solid #697a6e5c;z-index:3}
+.map-panel .map-switch,.map-panel .map-tools{top:22px;left:22px;border:1px solid #796c57;background:#efe4cc;box-shadow:inset 0 0 0 2px #f5ecd7,2px 3px 0 #64594c25;border-radius:2px;padding:3px;gap:0}
+.map-panel .map-tools{left:auto;right:22px}
+.map-panel .map-switch button,.map-panel .map-tools button{border-radius:0;border:0;min-height:35px;font:600 14px Georgia,"Songti SC","Noto Serif CJK SC",serif;color:#695a48;padding-inline:16px;box-shadow:none}
+.map-panel .map-tools button{font:21px Georgia,serif;width:39px;padding:0}
+.map-panel .map-switch button+button,.map-panel .map-tools button+button{border-left:1px solid #bcae91}
+.map-panel .map-switch button.active,.map-panel .map-tools button:hover{background:#c9ae86;color:#694631}
+.map-panel .od-timeline,.map-panel .visa-banner{bottom:79px;border:1px solid #7d6b53;background:#f0e4cbeF;color:#534739;border-radius:2px;box-shadow:inset 0 0 0 2px #fff2d6,2px 3px 0 #64594c30;padding:5px 9px;gap:9px}
+.od-timeline #routeSummary{font:500 13px Georgia,"Songti SC",serif;letter-spacing:.015em;color:#645340}
+.od-timeline button,.od-timeline #routeToggle,.od-timeline #routeEdit,.od-timeline #routeToggle.active{border-radius:0;background:none;color:#73533c;border:1px solid #b49b73;min-height:33px;padding:0 10px;font:600 13px Georgia,"Songti SC",serif}
+.od-timeline #routeToggle.active{background:#dcc29b;border:1px solid #9a7956;color:#604329}
+.od-timeline #routeToggle:not(.active){color:#77705f}
+.od-timeline #routePlay{background:#9e654d;color:#f8eed5;border-color:#785342;width:34px;padding:0}
+.board .side{bottom:18px;border:1px solid #8b785d;background:#eee3c9;box-shadow:inset 0 0 0 2px #faefd7,2px 3px 0 #64594c25;height:46px;padding:3px 5px;border-radius:2px;gap:0}
+.board .side :is(.country,.base-row){background:none;border-radius:0;border-right:1px solid #b9a17c60;color:#5a4c39;min-height:36px;font-family:Georgia,"Songti SC",serif;padding-inline:11px}
+.board .side :is(.country,.base-row):last-child{border-right:0}
+.board .side :is(.country,.base-row) strong{font:500 13px Georgia,"Songti SC",serif;letter-spacing:.025em}
+.board .side :is(.country,.base-row):is(:hover,.active){background:#d1b68c;color:#6b4731}
+.map-panel .info{border:1px solid #8c7657;background:#f3e7cc;box-shadow:inset 0 0 0 3px #fff1d2,3px 4px 0 #594e4035;border-radius:1px;padding:16px;color:#514538;max-width:280px}
+.map-panel .info h3{font:700 22px Georgia,"Songti SC",serif;letter-spacing:.02em}
+.map-panel .info :is(.countrylabel,.visit-date){color:#816d54}
+.map-panel .info .stamps button{background:#e5d3b2;border:1px solid #a68d67;border-radius:1px;color:#5c4c38}
+.map-panel .info .stamps button.active,.map-panel .info .stamps button:hover{background:#c89e75}
+.map-panel .info-actions :is(.primary,.low),.map-panel .info>.low{border-radius:0;font:600 13px Georgia,"Songti SC",serif;box-shadow:none;border:1px solid #9e8264;background:#e6d2b0;color:#6e5038}
+.map-panel .info-actions .primary{background:#9c654f;color:#f8ead2;border-color:#78583f}
+/* Quest chapter pages are framed illustrated plates, not dashboard cards. */
+body:is(:has(.quest-grid),:has(.chapter-rail),:has(.model-display)) .shell .odyssey-panel{width:min(1360px,100%);margin:27px auto 20px;padding:0 10px;background:none;border:0}
+body:is(:has(.quest-grid),:has(.chapter-rail),:has(.model-display)) .shell .section-top{padding:0 0 15px;border-bottom:1px solid #85725a78;margin-bottom:20px;align-items:center}
+body:is(:has(.quest-grid),:has(.chapter-rail),:has(.model-display)) .shell .section-top h1{font:600 31px Georgia,"Songti SC","Noto Serif CJK SC",serif;letter-spacing:.09em;color:#534431}
+body:is(:has(.quest-grid),:has(.chapter-rail),:has(.model-display)) .shell .section-top p{color:#887157;letter-spacing:.04em}
+body:is(:has(.quest-grid),:has(.chapter-rail),:has(.model-display)) .shell .section-top :is(.back,.progress-label){background:#dfcfb1;border:1px solid #a18b68;border-radius:0;color:#71573f;font:600 13px Georgia,"Songti SC",serif;box-shadow:none}
+.quest-grid{grid-template-columns:repeat(5,minmax(0,1fr));gap:18px 15px}
+.quest-grid .quest-tile,.chapter .task-tile{background:#f2e7ca;border:1px solid #a18a69;border-radius:0;box-shadow:none;padding:5px;gap:0;position:relative;text-align:left;overflow:hidden;transition:background .15s,transform .15s}
+.quest-grid .quest-tile:is(:hover,:focus-visible),.chapter .task-tile:is(:hover,:focus-visible){background:#ddc8a4;box-shadow:2px 3px 0 #8e77552c;transform:translateY(-3px)}
+.quest-grid .quest-tile[data-quest]:before{display:none!important;content:none!important}
+.quest-grid .quest-tile[data-quest] canvas{display:block!important;width:100%!important;max-width:none;min-width:0;height:auto;border-radius:0!important;aspect-ratio:3/2;object-fit:contain;filter:none;background:#d9c4a0}
+.quest-grid .quest-tile-info{display:flex;flex-direction:row;align-items:center;justify-content:space-between;width:100%;padding:10px 6px 7px;gap:4px;text-align:left}
+.quest-grid .quest-tile-info strong,.chapter .task-tile strong{font:600 17px Georgia,"Songti SC","Noto Serif CJK SC",serif;color:#534532;letter-spacing:.025em}
+.quest-grid .quest-tile-info small{display:block;font:10px Georgia,serif;color:#806e53;letter-spacing:.025em;margin-top:4px}
+.quest-grid .quest-progress{font:600 11px Georgia,"Songti SC",serif;text-align:right;background:none;color:#936047;padding:0;white-space:nowrap;min-width:0}
+.shell .chapter{background:none;border-radius:0;border:0;border-left:1px solid #aa967480;padding:1px 0 1px 20px;margin:0;box-shadow:none}
+.chapter .chapter-heading{border-bottom:1px solid #aa967480;padding-bottom:8px}
+.chapter-heading i{background:#d3b894!important;border:1px solid #9c8260!important;color:#6c4a32!important;border-radius:0!important;font-family:Georgia,serif!important}
+.chapter .task-tile canvas{background:#e7d8bb;border-radius:0;aspect-ratio:1.45;object-fit:contain}
+.chapter .task-tile-body{width:100%;text-align:left;padding:8px 7px 10px}
+.chapter .task-tile-body small{color:#88745a}
+.shell .model-display{border:1px solid #9c8b70;background:#e4d7b8;border-radius:0;box-shadow:inset 0 0 0 4px #f5eace}
+.model-display small{background:#f1e8cd;border:1px solid #a8906b;border-radius:0;color:#726044}
+body:is(:has(#board:not(.hidden)),:has(.quest-grid),:has(.chapter-rail),:has(.model-display)) :is(button,canvas):focus-visible{outline:2px solid #924d36;outline-offset:3px}
+@media(max-width:1140px){.quest-grid{grid-template-columns:repeat(4,minmax(0,1fr))}.quest-grid .quest-tile-info small{font-size:9px}.quest-grid .quest-tile-info strong{font-size:15px}.board .side :is(.country,.base-row){padding-inline:7px}.mast .stats{gap:9px}}
+@media(max-width:850px){body:is(:has(#board:not(.hidden)),:has(.quest-grid),:has(.chapter-rail),:has(.model-display)) .shell{padding:0 8px 10px}body:is(:has(#board:not(.hidden)),:has(.quest-grid),:has(.chapter-rail),:has(.model-display)) .mast{height:104px;min-height:104px;gap:0;flex-wrap:wrap;padding:6px 5px 4px}body:is(:has(#board:not(.hidden)),:has(.quest-grid),:has(.chapter-rail),:has(.model-display)) .mast .wordmark{font-size:18px}body:is(:has(#board:not(.hidden)),:has(.quest-grid),:has(.chapter-rail),:has(.model-display)) .mast .od-nav{width:100%;justify-content:space-around;gap:2px;align-self:auto}body:is(:has(#board:not(.hidden)),:has(.quest-grid),:has(.chapter-rail),:has(.model-display)) .mast .od-nav button{padding:4px 5px;font-size:12px;letter-spacing:.03em}.board .map-panel{height:calc(100dvh - 122px);min-height:430px}.map-panel .map-switch,.map-panel .map-tools{top:14px;left:14px}.map-panel .map-tools{left:auto;right:14px}.map-panel .map-switch button{min-height:31px;padding-inline:9px;font-size:12px}.map-panel .map-tools button{width:33px;min-height:31px}.map-panel .od-timeline{bottom:67px;max-width:95%;gap:5px}.board .side{bottom:11px;max-width:95%;height:44px}.board .side :is(.country,.base-row) strong{font-size:12px}body .paper-mode .paper-inner .paper-compass{top:62px;left:16px;width:77px;height:77px}.quest-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}.quest-grid .quest-tile-info{padding:7px 3px;gap:3px}.quest-grid .quest-progress{font-size:10px}.quest-grid .quest-tile-info strong{font-size:14px}body:is(:has(.quest-grid),:has(.chapter-rail),:has(.model-display)) .shell .odyssey-panel{padding:0 3px;margin-top:14px}}
+@media(max-width:560px){body .paper-mode .paper-inner .paper-compass{width:61px;height:61px;left:15px;top:58px}.map-panel .info{bottom:127px;left:12px}.quest-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.quest-grid .quest-tile-info strong{font-size:13px}.quest-grid .quest-tile-info small{display:none}.od-timeline #routeSummary{max-width:110px;font-size:11px}.od-timeline button,.od-timeline #routeToggle,.od-timeline #routeEdit,.od-timeline #routeToggle.active{font-size:11px;padding:0 6px}.od-timeline #routePlay{width:30px}.board .side :is(.country,.base-row){padding-inline:6px}.mast .stats{gap:5px}}
+@media(max-height:600px) and (orientation:landscape){.board .map-panel{height:calc(100dvh - 95px);min-height:320px}body .paper-mode .paper-inner .paper-compass{display:none!important}.map-panel .od-timeline{bottom:55px}.board .side{bottom:5px;height:38px}.map-panel .map-switch,.map-panel .map-tools{top:13px}}
